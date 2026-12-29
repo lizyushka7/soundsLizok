@@ -156,7 +156,7 @@ function resetSource(track) {
   if (objectURL) { URL.revokeObjectURL(objectURL); objectURL = null; }
   const file = localFiles.get(track.id);
   if (file) objectURL = URL.createObjectURL(file);
-  activeURL = objectURL || "sounds/" + encodeURIComponent(track.file);
+  activeURL = objectURL || "./" + encodeURIComponent(track.file);
   audio.src = activeURL;
 }
 function alignClip() {
