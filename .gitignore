@@ -1,0 +1,3 @@
+# Keep locally supplied recordings out of the public repository.
+/sounds/*
+!/sounds/README.txt
